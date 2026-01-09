@@ -64,8 +64,8 @@
             <scope>test</scope>
         </dependency>
         <dependency>
-            <groupId>org.postgresql</groupId>
-            <artifactId>postgresql</artifactId>
+            <groupId>com.mysql</groupId>
+            <artifactId>mysql-connector-j</artifactId>
             <scope>runtime</scope>
         </dependency>
         <dependency>
@@ -174,7 +174,7 @@
         <dependency>
             <groupId>org.apache.httpcomponents.core5</groupId>
             <artifactId>httpcore5</artifactId>
-            <version>5.2.3</version> <!-- Asegúrate de que la versión de httpcore5 coincida con httpclient5 -->
+            <!-- <version>5.2.3</version>  Asegúrate de que la versión de httpcore5 coincida con httpclient5 -->
         </dependency>
 
         <dependency>
